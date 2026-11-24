@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "0.3.1",
+  "versionCode": 40,
+  "versionName": "0.4.0",
   "apkUrl": "https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/apk/Aurea.apk",
-  "releaseNotes": "Aurea v0.3.1 (Build 39): Renovación de Ajustes con 5 estilos visuales (Áurea Clásico, Pergamino, Medianoche, Bosque y Rosa), eliminación de configuración técnica de TTS, exportación directa de Charlote como paquete .aurc de referencia, fase de descanso en Pomodoro, Room v14 con evaluación sustitutoria y reingeniería de Académico con niveles de rendimiento y simulador interactivo de notas."
+  "releaseNotes": "Aurea v0.4.0 (Build 40): Rediseño completo del Simulador de Notas en Académico (organizado por Conjuntos e Individuales, proyección fija con deltas en vivo, escenarios rápidos y filtros), nuevo motor de estrategias inteligentes para aprobar (Plan Equilibrado, Con Margen Seguro y Priorizar Mayor Peso con simulación en un toque), filtros y ordenamiento de cursos, barra de pulso diario en Inicio, edición de bloques y resumen semanal/diario de horas en Horarios, e indicador vivo de Pomodoro en la barra de navegación."
 }
