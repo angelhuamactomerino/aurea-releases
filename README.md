@@ -6,25 +6,25 @@ Canal oficial y público de distribución y actualización continua para **Aurea
 
 ## 📥 Descarga Directa de la Última Versión
 
-- **Última Versión:** `v0.5.1` (Build `42`)
+- **Última Versión:** `v0.5.2` (Build `43`)
 - **Descargar APK Oficial:** [Aurea.apk](https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/apk/Aurea.apk)
 - **Manifiesto de Versión:** [version.json](https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/version.json)
 
 ---
 
-## ✨ Novedades en v0.5.1 (Build 42)
+## ✨ Novedades en v0.5.2 (Build 43)
 
-- **Aporte al Ponderado en Vivo en Cada Curso y Evaluación:**
-  - Cada tarjeta de curso muestra ahora una barra dedicada de **Aporte al ponderado** indicando cuánto ponderado del ciclo te va dando (`Actual`, `Asegurado` y `Techo` sobre el máximo teórico según créditos), su `% del ciclo` y su sensibilidad (`+1 pt aquí = +0.XX al ponderado`).
-  - Cada evaluación individual y cada conjunto muestran en vivo cuántos puntos del curso y cuántos puntos del **ponderado del ciclo** aportan (`+X.XX pts · +Y.YY pond.`).
-- **Simulador de Notas con Ponderado Completo y Meta Libre:**
-  - Panel en vivo dentro del simulador de curso mostrando simultáneamente **cuánto te da ese curso al ponderado** (`Actual` y `Asegurado` con deltas) y el **Ponderado del Ciclo** (`Calificadas` y `Asegurado`), funcionando incluso con 1 o más cursos.
-  - Nuevo chip **`Otra...`** para resolver cualquier meta decimal personalizada y despliegue de nota final redondeada en tiempo real.
-- **Nuevo Simulador Global de Ponderado del Ciclo (Multicurso) y Desglose Visual:**
-  - Accesible en 1 toque desde el encabezado y desde **Analítica**: permite ajustar todos los cursos a la vez con controles rápidos, ver el aporte exacto de cada curso, créditos aprobados y resolver metas de ponderado del ciclo respetando el rango real `[asegurado, techo]` de cada curso.
-  - Nueva tarjeta **Desglose del Ponderado** con barra apilada multicolor (`Actual` vs `Asegurado`) en **Analítica** y propagación fiel del redondeo por curso al ponderado del ciclo + normalización exacta de aportes en sílabos >100%.
+- **Centro de Exportación Completa del Ciclo Académico (`AcademicCycleExporter`):**
+  - Accesible en 1 toque desde el botón superior de descarga en Académico y desde la pestaña **Analítica**.
+  - Exporta **todos los datos del ciclo** en 4 formatos listos para usar:
+    - **Reporte Completo (`.md`):** legible para personas, tutores o asistentes de IA; incluye resumen del ponderado, **cuánto vale cada crédito** (`% del ciclo`, máx. puntos y sensibilidad `+1 pt`), tabla comparativa de cursos, todas las notas obtenidas por curso y conjunto (marcando `Eliminada` y `PENDIENTE`), qué te falta para aprobar, estrategias verificadas, meta personal, sustitutorio, agenda pendiente y radar de mayor impacto.
+    - **Hoja de Cálculo (`.csv` UTF-8 BOM):** lista para Excel y Google Sheets con filas estructuradas de `RESUMEN_CICLO`, `CURSO` y `EVALUACION`.
+    - **Boleta Imprimible (`.pdf`):** documento nativo A4 multipágina listo para archivar, imprimir o compartir.
+    - **Respaldo Estructurado (`.json`):** exportación íntegra sin pérdida de todos los campos calculados y evaluaciones.
+  - Incluye **vista previa**, **Compartir archivo** (`FileProvider`), **Guardar en el dispositivo** (Storage Access Framework) y **Copiar al portapapeles**.
 
-### Anterior: v0.5.0 (Build 41)
+### Anteriores: v0.5.1 (Build 42) y v0.5.0 (Build 41)
+- Aporte exacto al Ponderado del Ciclo en cada tarjeta de curso, evaluación y simulador; **Simulador Global de Ponderado del Ciclo (multicurso)** y tarjeta **Desglose del Ponderado** en Analítica.
 - Auditoría matemática con `BigDecimal` + bisección exacta, eliminación de las N notas más bajas (`Eliminada`), redondeo final por curso, Meta Personal, plantillas de sílabo en 1 toque, fechas con selector, registro rápido de notas y organización en 3 vistas (`Cursos`, `Agenda`, `Analítica`).
 
 ---

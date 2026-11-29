@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "0.5.1",
+  "versionCode": 43,
+  "versionName": "0.5.2",
   "apkUrl": "https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/apk/Aurea.apk",
-  "releaseNotes": "Aurea v0.5.1 (Build 42): Aporte al Ponderado en vivo en cada curso, en cada evaluación y al simular. Cada tarjeta de curso ahora muestra cuánto ponderado del ciclo te va dando (actual, asegurado y techo sobre el máximo del curso, % del ciclo y sensibilidad +1 pt). El Simulador de Notas muestra en vivo tanto el aporte exacto del curso como el Ponderado del Ciclo (Calificadas y Asegurado con deltas), además de meta personalizada libre ('Otra...'). Nuevo Simulador Global de Ponderado del Ciclo multicurso con solucionador de meta de ponderado respetando el rango real [asegurado, techo] de cada curso, nueva tarjeta visual de Desglose del Ponderado en Analítica, redondeo de curso propagado al ponderado del ciclo y normalización exacta de aportes por conjunto en sílabos >100%."
+  "releaseNotes": "Aurea v0.5.2 (Build 43): Nuevo Centro de Exportación Completa del Ciclo Académico en 4 formatos — Reporte Completo (.md), Hoja de Cálculo para Excel/Google Sheets (.csv UTF-8), Boleta Imprimible A4 multipágina (.pdf) y Respaldo Estructurado (.json). Incluye todas tus notas ya obtenidas por curso, evaluaciones eliminadas y pendientes, cuánto vale exactamente cada crédito en el ciclo (% del ciclo, máx. pts y sensibilidad +1 pt), qué te falta para aprobar, estrategias verificadas, meta personal, sustitutorio y agenda pendiente, con vista previa, compartir archivo, guardar en el dispositivo (SAF) y copiar al portapapeles."
 }
