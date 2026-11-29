@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "0.5.0",
+  "versionCode": 42,
+  "versionName": "0.5.1",
   "apkUrl": "https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/apk/Aurea.apk",
-  "releaseNotes": "Aurea v0.5.0 (Build 41): Renovación integral y auditoría matemática de la pestaña Académico. Motor BigDecimal y bisección exacta que garantiza precisión sin errores de coma flotante en redondeos (.5 a favor / piso), pesos >100%, planes de aprobación y sustitutorio. Nuevo soporte para eliminar las N notas más bajas en conjuntos (con insignia visual), redondeo de nota final del curso, Meta Personal por materia, plantillas de sílabo en 1 toque, fechas de evaluación con selector y registro rápido de nota. Nueva organización en 3 vistas (Cursos, Agenda y Analítica) con barras visuales de rango (asegurado → techo), radar de mayor impacto en el ponderado, historial multiciclo con gráfico de tendencia, simulador con impacto en vivo en el ponderado del ciclo y reporte compartible (Room v15)."
+  "releaseNotes": "Aurea v0.5.1 (Build 42): Aporte al Ponderado en vivo en cada curso, en cada evaluación y al simular. Cada tarjeta de curso ahora muestra cuánto ponderado del ciclo te va dando (actual, asegurado y techo sobre el máximo del curso, % del ciclo y sensibilidad +1 pt). El Simulador de Notas muestra en vivo tanto el aporte exacto del curso como el Ponderado del Ciclo (Calificadas y Asegurado con deltas), además de meta personalizada libre ('Otra...'). Nuevo Simulador Global de Ponderado del Ciclo multicurso con solucionador de meta de ponderado respetando el rango real [asegurado, techo] de cada curso, nueva tarjeta visual de Desglose del Ponderado en Analítica, redondeo de curso propagado al ponderado del ciclo y normalización exacta de aportes por conjunto en sílabos >100%."
 }

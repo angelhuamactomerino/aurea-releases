@@ -6,26 +6,26 @@ Canal oficial y público de distribución y actualización continua para **Aurea
 
 ## 📥 Descarga Directa de la Última Versión
 
-- **Última Versión:** `v0.5.0` (Build `41`)
+- **Última Versión:** `v0.5.1` (Build `42`)
 - **Descargar APK Oficial:** [Aurea.apk](https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/apk/Aurea.apk)
 - **Manifiesto de Versión:** [version.json](https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/version.json)
 
 ---
 
-## ✨ Novedades en v0.5.0 (Build 41)
+## ✨ Novedades en v0.5.1 (Build 42)
 
-- **Auditoría Matemática y Motor de Precisión (`AcademicCalculator` + `BigDecimal`):**
-  - Resolución exacta mediante `BigDecimal` y bisección centesimal que elimina errores de coma flotante IEEE 754 (ej. pesos 15%/15%/70% o promedios `.5` con ruido decimal) y garantiza que cada estrategia generada apruebe exactamente el curso al simularla.
-  - Cálculo exacto de peor caso (**Asegurado**, pendientes = 0), mejor caso (**Techo alcanzable**), déficit normalizado (incluso con pesos >100%) y **examen sustitutorio** con candidatos ordenados y simulación en 1 toque.
-- **Nuevas Reglas Universitarias Reales (Room v15 + Cloud Sync):**
-  - **Eliminar las N notas más bajas** dentro de conjuntos de prácticas o laboratorios, mostrando la insignia `Eliminada` en vivo tanto en tarjetas como en el simulador.
-  - **Redondeo de nota final del curso** (`Decimales`, `.5 a favor` ej. 10.5 → 11, y `Piso`) y **Meta Personal** por curso con seguimiento dedicado incluso tras asegurar la aprobación.
-  - **Plantillas de Sílabo en 1 toque** (Clásico Universitario, Ciencias e Ingeniería, Evaluación Continua, Proyecto y Talleres, Parcial + Final) y **Fechas de evaluación** con selector de calendario.
-- **Nueva Organización en 3 Vistas (`Cursos`, `Agenda`, `Analítica`) y Simulador Potenciado:**
-  - **Cursos:** buscador, barra visual de rango (`asegurado → techo` con marcador de mínimo y meta), registro rápido de notas en 1 toque y barra de avance temporal del ciclo.
-  - **Agenda:** línea de tiempo de evaluaciones pendientes (Atrasadas, Próximos 7 días, Programadas y Sin fecha) con calificación rápida.
-  - **Analítica:** mapa visual comparativo por curso, **Radar de Mayor Impacto en el Ponderado** según créditos, balance de créditos, **Historial Multiciclo** con gráfico de tendencia y exportación/compartición del reporte del ciclo.
-  - **Simulador:** impacto en vivo en el **Ponderado del Ciclo**, solucionador rápido de meta (`11 / 13 / 15 / 16 / 18`), candidatos de sustitutorio y entrada decimal exacta al tocar cualquier nota.
+- **Aporte al Ponderado en Vivo en Cada Curso y Evaluación:**
+  - Cada tarjeta de curso muestra ahora una barra dedicada de **Aporte al ponderado** indicando cuánto ponderado del ciclo te va dando (`Actual`, `Asegurado` y `Techo` sobre el máximo teórico según créditos), su `% del ciclo` y su sensibilidad (`+1 pt aquí = +0.XX al ponderado`).
+  - Cada evaluación individual y cada conjunto muestran en vivo cuántos puntos del curso y cuántos puntos del **ponderado del ciclo** aportan (`+X.XX pts · +Y.YY pond.`).
+- **Simulador de Notas con Ponderado Completo y Meta Libre:**
+  - Panel en vivo dentro del simulador de curso mostrando simultáneamente **cuánto te da ese curso al ponderado** (`Actual` y `Asegurado` con deltas) y el **Ponderado del Ciclo** (`Calificadas` y `Asegurado`), funcionando incluso con 1 o más cursos.
+  - Nuevo chip **`Otra...`** para resolver cualquier meta decimal personalizada y despliegue de nota final redondeada en tiempo real.
+- **Nuevo Simulador Global de Ponderado del Ciclo (Multicurso) y Desglose Visual:**
+  - Accesible en 1 toque desde el encabezado y desde **Analítica**: permite ajustar todos los cursos a la vez con controles rápidos, ver el aporte exacto de cada curso, créditos aprobados y resolver metas de ponderado del ciclo respetando el rango real `[asegurado, techo]` de cada curso.
+  - Nueva tarjeta **Desglose del Ponderado** con barra apilada multicolor (`Actual` vs `Asegurado`) en **Analítica** y propagación fiel del redondeo por curso al ponderado del ciclo + normalización exacta de aportes en sílabos >100%.
+
+### Anterior: v0.5.0 (Build 41)
+- Auditoría matemática con `BigDecimal` + bisección exacta, eliminación de las N notas más bajas (`Eliminada`), redondeo final por curso, Meta Personal, plantillas de sílabo en 1 toque, fechas con selector, registro rápido de notas y organización en 3 vistas (`Cursos`, `Agenda`, `Analítica`).
 
 ---
 
