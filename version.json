@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "0.4.0",
+  "versionCode": 41,
+  "versionName": "0.5.0",
   "apkUrl": "https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/apk/Aurea.apk",
-  "releaseNotes": "Aurea v0.4.0 (Build 40): Rediseño completo del Simulador de Notas en Académico (organizado por Conjuntos e Individuales, proyección fija con deltas en vivo, escenarios rápidos y filtros), nuevo motor de estrategias inteligentes para aprobar (Plan Equilibrado, Con Margen Seguro y Priorizar Mayor Peso con simulación en un toque), filtros y ordenamiento de cursos, barra de pulso diario en Inicio, edición de bloques y resumen semanal/diario de horas en Horarios, e indicador vivo de Pomodoro en la barra de navegación."
+  "releaseNotes": "Aurea v0.5.0 (Build 41): Renovación integral y auditoría matemática de la pestaña Académico. Motor BigDecimal y bisección exacta que garantiza precisión sin errores de coma flotante en redondeos (.5 a favor / piso), pesos >100%, planes de aprobación y sustitutorio. Nuevo soporte para eliminar las N notas más bajas en conjuntos (con insignia visual), redondeo de nota final del curso, Meta Personal por materia, plantillas de sílabo en 1 toque, fechas de evaluación con selector y registro rápido de nota. Nueva organización en 3 vistas (Cursos, Agenda y Analítica) con barras visuales de rango (asegurado → techo), radar de mayor impacto en el ponderado, historial multiciclo con gráfico de tendencia, simulador con impacto en vivo en el ponderado del ciclo y reporte compartible (Room v15)."
 }

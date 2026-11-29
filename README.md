@@ -6,19 +6,26 @@ Canal oficial y público de distribución y actualización continua para **Aurea
 
 ## 📥 Descarga Directa de la Última Versión
 
-- **Última Versión:** `v0.2.4` (Build `32`)
+- **Última Versión:** `v0.5.0` (Build `41`)
 - **Descargar APK Oficial:** [Aurea.apk](https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/apk/Aurea.apk)
 - **Manifiesto de Versión:** [version.json](https://raw.githubusercontent.com/angelhuamactomerino/aurea-releases/main/version.json)
 
 ---
 
-## ✨ Novedades en v0.2.4 (Build 32)
+## ✨ Novedades en v0.5.0 (Build 41)
 
-- **Corrección Exhaustiva de Inicio de Sesión y Firestore (Método del Elefante y Pez Dorado):**
-  - **Solución al error `Failed to get document from server... local cache`:** Al cerrar y reabrir sesión con Google, Firestore implementa reintentos con retraso exponencial para permitir que la conexión gRPC y el token de autenticación se estabilicen.
-  - **Recuperación Inteligente desde Caché Local:** Si el servidor no responde por problemas de red o latencia, la aplicación consulta la caché local persistente de Firestore del dispositivo, restaurando de inmediato los datos del usuario sin bloquear el acceso ni forzar cierres de sesión.
-  - **Sesión Resiliente Offline:** Si no hay internet durante el login, la sesión permanece iniciada y los datos se sincronizan automáticamente con el servidor al recuperar la conexión.
-  - **Cierre de Sesión Síncrono y Seguro:** Limpieza completa del estado de `CredentialManager` y prevención de subidas redundantes mediante una ventana de gracia post-sincronización (`remoteApplyGraceUntilEpoch`).
+- **Auditoría Matemática y Motor de Precisión (`AcademicCalculator` + `BigDecimal`):**
+  - Resolución exacta mediante `BigDecimal` y bisección centesimal que elimina errores de coma flotante IEEE 754 (ej. pesos 15%/15%/70% o promedios `.5` con ruido decimal) y garantiza que cada estrategia generada apruebe exactamente el curso al simularla.
+  - Cálculo exacto de peor caso (**Asegurado**, pendientes = 0), mejor caso (**Techo alcanzable**), déficit normalizado (incluso con pesos >100%) y **examen sustitutorio** con candidatos ordenados y simulación en 1 toque.
+- **Nuevas Reglas Universitarias Reales (Room v15 + Cloud Sync):**
+  - **Eliminar las N notas más bajas** dentro de conjuntos de prácticas o laboratorios, mostrando la insignia `Eliminada` en vivo tanto en tarjetas como en el simulador.
+  - **Redondeo de nota final del curso** (`Decimales`, `.5 a favor` ej. 10.5 → 11, y `Piso`) y **Meta Personal** por curso con seguimiento dedicado incluso tras asegurar la aprobación.
+  - **Plantillas de Sílabo en 1 toque** (Clásico Universitario, Ciencias e Ingeniería, Evaluación Continua, Proyecto y Talleres, Parcial + Final) y **Fechas de evaluación** con selector de calendario.
+- **Nueva Organización en 3 Vistas (`Cursos`, `Agenda`, `Analítica`) y Simulador Potenciado:**
+  - **Cursos:** buscador, barra visual de rango (`asegurado → techo` con marcador de mínimo y meta), registro rápido de notas en 1 toque y barra de avance temporal del ciclo.
+  - **Agenda:** línea de tiempo de evaluaciones pendientes (Atrasadas, Próximos 7 días, Programadas y Sin fecha) con calificación rápida.
+  - **Analítica:** mapa visual comparativo por curso, **Radar de Mayor Impacto en el Ponderado** según créditos, balance de créditos, **Historial Multiciclo** con gráfico de tendencia y exportación/compartición del reporte del ciclo.
+  - **Simulador:** impacto en vivo en el **Ponderado del Ciclo**, solucionador rápido de meta (`11 / 13 / 15 / 16 / 18`), candidatos de sustitutorio y entrada decimal exacta al tocar cualquier nota.
 
 ---
 
